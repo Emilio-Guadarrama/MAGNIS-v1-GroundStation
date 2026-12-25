@@ -3,6 +3,10 @@
 
 ---
 
+**Status:** finished, not yet fully tested in the field.
+
+---
+
 ## What is this?
 
 MAGNIS v1 is the ground station of Ignitia Rocket Lab's IGNIS avionics family. It receives the
@@ -195,7 +199,7 @@ Routing diagrams and the bottom silkscreen proposal are in `Docs/`.
 
 ## Firmware
 
-`Firmware/MAGNIS_GS_v1/MAGNIS_GS_v1.ino` — **preliminary, not tested on hardware yet.**
+`Firmware/MAGNIS_GS_v1/MAGNIS_GS_v1.ino`
 
 **Arduino IDE settings:** board *ESP32 Dev Module*, Flash Size 4 MB, PSRAM disabled.
 **Libraries:** RadioLib (jgromes, 7.x), Adafruit NeoPixel, TinyGPSPlus. WiFi, WebServer, SD, SPI
